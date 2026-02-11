@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-10T10:54:01 IST" name="Suite" finished-at="2026-02-10T10:54:08 IST" duration-ms="7307">
+    <groups>
+    </groups>
+    <test started-at="2026-02-10T10:54:01 IST" name="Test2" finished-at="2026-02-10T10:54:08 IST" duration-ms="7183">
+      <class name="UsingTestNG.DemoApps">
+        <test-method signature="flip()[pri:0, instance:UsingTestNG.DemoApps@7770f470]" started-at="2026-02-10T10:54:01 IST" name="flip" finished-at="2026-02-10T10:54:05 IST" duration-ms="3766" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- flip -->
+      </class> <!-- UsingTestNG.DemoApps -->
+      <class name="UsingTestNG.FaceBook">
+        <test-method signature="flip()[pri:0, instance:UsingTestNG.FaceBook@5e5d171f]" started-at="2026-02-10T10:54:05 IST" name="flip" finished-at="2026-02-10T10:54:08 IST" duration-ms="3360" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- flip -->
+      </class> <!-- UsingTestNG.FaceBook -->
+    </test> <!-- Test2 -->
+    <test started-at="2026-02-10T10:54:01 IST" name="Test1" finished-at="2026-02-10T10:54:08 IST" duration-ms="7307">
+      <class name="UsingTestNG.ShopperStack">
+        <test-method signature="flip()[pri:0, instance:UsingTestNG.ShopperStack@3754a4bf]" started-at="2026-02-10T10:54:04 IST" name="flip" finished-at="2026-02-10T10:54:08 IST" duration-ms="3991" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- flip -->
+      </class> <!-- UsingTestNG.ShopperStack -->
+      <class name="UsingTestNG.Flipkart">
+        <test-method signature="flip()[pri:0, instance:UsingTestNG.Flipkart@6771beb3]" started-at="2026-02-10T10:54:01 IST" name="flip" finished-at="2026-02-10T10:54:04 IST" duration-ms="3256" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- flip -->
+      </class> <!-- UsingTestNG.Flipkart -->
+    </test> <!-- Test1 -->
+  </suite> <!-- Suite -->
+</testng-results>
